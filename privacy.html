@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Chris Photo Vault</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1c1e21;
+      --muted: #5f6672;
+      --accent: #0f766e;
+      --border: #e3e6ea;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111418;
+        --card: #1a1f26;
+        --text: #f0f2f5;
+        --muted: #a1a8b3;
+        --accent: #2dd4bf;
+        --border: #2c333d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.75rem;
+    }
+    h1 {
+      margin: 0 0 0.25rem;
+      font-size: 1.75rem;
+    }
+    .updated {
+      margin: 0 0 1.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    h2 {
+      margin: 1.5rem 0 0.5rem;
+      font-size: 1.15rem;
+    }
+    p, li {
+      color: var(--text);
+      font-size: 0.96rem;
+    }
+    ul {
+      padding-left: 1.25rem;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .back {
+      display: inline-block;
+      margin-bottom: 1rem;
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <a class="back" href="index.html">&larr; Back to Chris Photo Vault</a>
+    <article class="card">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: December 31, 2026</p>
+
+      <p>
+        Chris Photo Vault is a private WhatsApp photo archiving utility operated by Chris (Switzerland)
+        for a small list of pre-approved contacts.
+      </p>
+
+      <h2>Data Collected</h2>
+      <ul>
+        <li>Sender phone number (used solely to verify allowlist membership and organize saved photos).</li>
+        <li>Photos, image documents, optional captions, and message timestamps sent by pre-approved contacts.</li>
+        <li>Technical message identifiers required to prevent duplicate downloads.</li>
+      </ul>
+      <p>Messages from phone numbers not on the owner&rsquo;s allowlist are rejected without downloading any media.</p>
+
+      <h2>How Data Is Used</h2>
+      <p>
+        Collected data is used exclusively for private photo archiving on local storage controlled by the owner.
+        No data is sold, rented, used for advertising, or shared with third parties.
+      </p>
+
+      <h2 id="data-deletion">Data Deletion</h2>
+      <p>
+        Pre-approved contacts may request removal of their archived photos or phone number from the allowlist
+        at any time by contacting the owner at <a href="mailto:contact@example.com">contact@example.com</a>.
+        Upon request, the corresponding files and database records will be deleted from local storage promptly.
+      </p>
+    </article>
+  </main>
+</body>
+</html>
